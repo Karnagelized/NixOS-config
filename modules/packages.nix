@@ -89,7 +89,7 @@ let
     # UI для докера
     lazydocker
   	python3
-  	python313Packages.pip
+  	python313Packages.uv
   	# NodeJS
   	elmPackages.nodejs
   	nest-cli
