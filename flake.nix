@@ -3,7 +3,7 @@
 
   inputs = {
 		nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
-    # Стабильная ветку 25.11
+    # Стабильная ветка 25.11
     nixpkgs-stable.url = "github:NixOS/nixpkgs/nixos-25.11";
 
     # Нестабильная ветка пакетов (Unstable)

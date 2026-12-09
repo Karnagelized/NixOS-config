@@ -32,6 +32,7 @@ NixOS-Config/
 │   ├── git.config.nix
 │   ├── gnome-binds.config.nix
 │   ├── kitty.config.nix
+│   ├── onlyoffice.nix
 │   └── zsh.config.nix
 ├── exports/
 │   └── p10k.zsh
@@ -41,7 +42,6 @@ NixOS-Config/
 │   └── root/
 │       └── default.nix
 ├── modules/
-│   ├── games.nix
 │   ├── gnome.nix
 │   ├── hardware.nix
 │   ├── keyboard.nix
@@ -80,6 +80,7 @@ NixOS-Config/
 * `git.config.nix` - Конфигурация Git
 * `gnome-binds.config.nix` - Бинды для GNOME оболочки
 * `kitty.config.nix` - Конфигурация kitty терминала
+* `onlyoffice.nix` - Конфигурация OnlyOffice
 * `zsh.config.nix` - Конфигурация zsh
 
 `exports:`
@@ -92,7 +93,6 @@ NixOS-Config/
 * `default.nix` - Системные настройки для Desktop профиля с DE GNOME
 
 `modules:`
-* `games.nix` - Модуль настройки игр 
 * `gnome.nix` - Модуль настройки GNOME окружения 
 * `hardware.nix` - Модуль настройки графики/железа
 * `keyboard.nix` - Модуль настройки клавиатуры

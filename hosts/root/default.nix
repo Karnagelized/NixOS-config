@@ -22,7 +22,6 @@
       ../../modules/hardware.nix
       ../../modules/packages.nix
       ../../modules/keyboard.nix
-      ../../modules/games.nix
       ../../modules/steam.nix
     ];
 
