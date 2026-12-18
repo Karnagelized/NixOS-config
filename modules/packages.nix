@@ -55,11 +55,11 @@ let
     mediawriter
     # Скачивание видео по ссылке
     parabolic
+    telegram-desktop
   ];
 
   # Пакеты программ (Нестабильная ветка)
   unstablePackages = with pkgs-unstable; [
-    telegram-desktop
     postman
   ];
 
