@@ -6,6 +6,11 @@
 
     packages = [
       "org.pgadmin.pgadmin4"
+      "com.usebottles.bottles"
+    ];
+
+    overrides.settings."com.usebottles.bottles".Context.filesystems = [
+      "/mnt/storage/Games/Bottles:rw"
     ];
 
     update.auto = {
