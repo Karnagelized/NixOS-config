@@ -6,6 +6,8 @@
 
     packages = [
       "org.pgadmin.pgadmin4"
+      # Браузер Zen
+      "app.zen_browser.zen"
       "com.usebottles.bottles"
     ];
 
