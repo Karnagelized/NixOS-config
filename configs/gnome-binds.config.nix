@@ -1,8 +1,11 @@
-{ config, ... }:
+{ lib, ... }:
 {
   dconf.enable = true;
 
   dconf.settings = {
+    # GNOME ждёт 5 минут, прежде чем показать окно "Приложение не отвечает".
+    "org/gnome/mutter".check-alive-timeout = lib.hm.gvariant.mkUint32 300000;
+
     # libgda 6 падает внутри GNOME Shell при запуске Copyous.
     # JSON-backend хранит историю на диске, но не использует libgda.
     "org/gnome/shell/extensions/copyous" = {
